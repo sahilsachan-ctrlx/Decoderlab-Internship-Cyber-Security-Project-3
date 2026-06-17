@@ -1,0 +1,13 @@
+PHISHING ANALYSIS REPORT
+==============================
+
+Risk Score: 70
+Risk Level: HIGH
+
+Findings:
+- Suspicious keyword detected: 'urgent'
+- Suspicious keyword detected: 'verify'
+- Suspicious keyword detected: 'password'
+- Suspicious keyword detected: 'click here'
+- Suspicious keyword detected: 'suspended'
+- Suspicious URL detected: https://secure-bank-login-update-example123456789.com/login
